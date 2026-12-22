@@ -1,39 +1,25 @@
-# Hi, I'm Naman Waliya
+[<img src="assets/naman.webp" width="100%" alt="Naman Waliya · Computer vision and 3D web development. A particle knot inspired by Aetheris.">](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/)
 
-**AI/ML student · 3D web developer · Computer vision enthusiast**
+I build 3D scenes you can control with your hands in a web browser. I’m studying for a B.Tech in AI and machine learning at Quantum University.
 
-I build interactive experiences that combine artificial intelligence, computer vision, and real-time 3D graphics. My work focuses on intuitive interfaces that people can control through gestures and movement.
+**[View my portfolio](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/)** &nbsp; · &nbsp; [Get in touch](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/#contact) &nbsp; · &nbsp; Open to AI/ML and software engineering internships
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/namanwaliya5-gif)
+## Selected work
 
-## Featured projects
+### Aetheris · Gesture-controlled particles
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Aetheris](https://github.com/namanwaliya5-gif/gesture-particle-3d) | Real-time 3D particle forms controlled with hand gestures, mouse, and keyboard. | TypeScript, Three.js, MediaPipe |
-| [3D Portfolio](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/) | Interactive 3D portfolio with a gesture-ready, WebGL 2 experience and a progressive fallback. | JavaScript, WebGL 2, CSS |
-| [Heliova](https://github.com/namanwaliya5-gif/heliova) | Explore Earth at night, navigate eight planets, and travel beyond the Milky Way. | JavaScript, WebGL 2, Three.js |
+Open your hand to expand a galaxy of particles. Pinch to change its colors. In Aetheris, press <kbd>7</kbd> to see the [torus knot from my banner](https://github.com/namanwaliya5-gif/gesture-particle-3d/blob/ee89c3780dd2d6880df60aa5899678f232125896/src/templates.ts#L672-L690). You can also explore all 11 shapes with a mouse and keyboard.
 
-## Skills and tools
+[Run locally](https://github.com/namanwaliya5-gif/gesture-particle-3d#getting-started) · [Source](https://github.com/namanwaliya5-gif/gesture-particle-3d) &nbsp; · &nbsp; <sub>Three.js · MediaPipe · TypeScript</sub>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+### Heliova · 3D space atlas
 
-## Current focus
+Start above Earth at dusk, zoom out to see all eight planetary orbits, then search for **M31** to visit Andromeda. I used [Kepler’s equation](https://github.com/namanwaliya5-gif/heliova/blob/15c78b99ebb993e0f2985e28ee14a64bc1e2d182/atlas.js#L29-L42) to model how the planets move.
 
-- Building practical computer vision applications
-- Creating immersive 3D interfaces for the web
-- Exploring AI/ML systems and software engineering
-- Open to AI/ML and software engineering internships
+[Explore the atlas](https://namanwaliya5-gif.github.io/heliova/) · [Source](https://github.com/namanwaliya5-gif/heliova) &nbsp; · &nbsp; <sub>WebGL 2 · GLSL · JavaScript</sub>
 
-## Let's connect
+### Orbit · Interactive portfolio
 
-- **Portfolio:** [namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/)
-- **GitHub:** [@namanwaliya5-gif](https://github.com/namanwaliya5-gif)
+Drag Orbit, the robot on my portfolio, to spin it around. I [pre-rendered 64 angles](https://github.com/namanwaliya5-gif/Naman-Waliya-3D-Portfolio/blob/2a44a9891fed7aedd25fb5bee188c06c810656ab/script.js#L765-L792) so the robot still responds to a swipe on devices without WebGL 2.
+
+[Meet Orbit](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/) · [Source](https://github.com/namanwaliya5-gif/Naman-Waliya-3D-Portfolio) &nbsp; · &nbsp; <sub>JavaScript · WebGL 2 · CSS</sub>
