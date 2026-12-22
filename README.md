@@ -77,4 +77,8 @@ I packed 64 pre-rendered views into an 8 × 8 image grid. On the first turn, the
 
 ---
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/namanwaliya5-gif/namanwaliya5-gif/main/assets/snake.svg"><img src="assets/snake.svg" alt="A purple snake moves across a grid, collecting green squares in a loop." width="100%"></a>
+</p>
+
 [Portfolio](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/) &nbsp; · &nbsp; [Contact](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/#contact) &nbsp; · &nbsp; [Back to projects ↑](#selected-work)
