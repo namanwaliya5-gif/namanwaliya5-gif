@@ -1,34 +1,39 @@
-# Naman Waliya
+# Hi, I'm Naman Waliya
 
-I build 3D interfaces you can control with a gesture. I study AI and machine learning at Quantum University.
+**AI/ML student · 3D web developer · Computer vision enthusiast**
 
-**[Portfolio ↗](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/)** &nbsp; · &nbsp; [Contact](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/#contact) &nbsp; · &nbsp; Open to AI/ML and software engineering internships
+I build interactive experiences that combine artificial intelligence, computer vision, and real-time 3D graphics. My work focuses on intuitive interfaces that people can control through gestures and movement.
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/namanwaliya5-gif/gesture-particle-3d"><img src="https://raw.githubusercontent.com/namanwaliya5-gif/Naman-Waliya-3D-Portfolio/13f9e8a062b0a8ab073516dea5f02a8a680b3dbf/assets/particles.webp" width="100%" alt="Aetheris project illustration of a violet planet made of particles"></a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/"><img src="https://raw.githubusercontent.com/namanwaliya5-gif/Naman-Waliya-3D-Portfolio/13f9e8a062b0a8ab073516dea5f02a8a680b3dbf/assets/orbit.webp" width="52%" alt="Orbit, the blue-eyed robot from my interactive portfolio"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/namanwaliya5-gif/gesture-particle-3d">Aetheris</a></h3>
-      <p>Spread your hands to expand a galaxy. Pinch to change its colors. Try all 11 shapes with or without a camera.</p>
-      <p><sub>TypeScript · Three.js · MediaPipe</sub></p>
-      <a href="https://github.com/namanwaliya5-gif/gesture-particle-3d#getting-started">Quickstart</a> · <a href="https://github.com/namanwaliya5-gif/gesture-particle-3d/blob/ee89c3780dd2d6880df60aa5899678f232125896/src/vision/gestureClassifier.ts#L212-L240">Gesture code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/">3D Portfolio</a></h3>
-      <p>Drag to turn Orbit, my 3D robot. On devices without WebGL 2, I use 64 pre-rendered views to keep it moving.</p>
-      <p><sub>JavaScript · WebGL 2 · CSS</sub></p>
-      <a href="https://github.com/namanwaliya5-gif/Naman-Waliya-3D-Portfolio">Source</a> · <a href="https://github.com/namanwaliya5-gif/Naman-Waliya-3D-Portfolio/blob/13f9e8a062b0a8ab073516dea5f02a8a680b3dbf/script.js#L765-L792">Fallback code</a>
-    </td>
-  </tr>
-</table>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/namanwaliya5-gif)
 
-<p align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" width="100%" alt="Snake animation" />
-</p>
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Aetheris](https://github.com/namanwaliya5-gif/gesture-particle-3d) | Real-time 3D particle forms controlled with hand gestures, mouse, and keyboard. | TypeScript, Three.js, MediaPipe |
+| [3D Portfolio](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/) | Interactive 3D portfolio with a gesture-ready, WebGL 2 experience and a progressive fallback. | JavaScript, WebGL 2, CSS |
+| [Heliova](https://github.com/namanwaliya5-gif/heliova) | Explore Earth at night, navigate eight planets, and travel beyond the Milky Way. | JavaScript, WebGL 2, Three.js |
+
+## Skills and tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+## Current focus
+
+- Building practical computer vision applications
+- Creating immersive 3D interfaces for the web
+- Exploring AI/ML systems and software engineering
+- Open to AI/ML and software engineering internships
+
+## Let's connect
+
+- **Portfolio:** [namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio](https://namanwaliya5-gif.github.io/Naman-Waliya-3D-Portfolio/)
+- **GitHub:** [@namanwaliya5-gif](https://github.com/namanwaliya5-gif)
